@@ -1,7 +1,7 @@
 #include <inttypes.h>
 #include <stdint.h>
 #include <stdio.h>
-
+#include <stdio.h>
 #include "dhcp.h"
 
 /* Helper function for debugging purposes only. Given an array of binary
