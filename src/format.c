@@ -113,7 +113,7 @@ dump_msg (msg_t *msg, size_t size)
     }
 
     int optionArea = size -242;
-
+  
     //Offer, ACK
     if(type ==2 || type ==5)
     {
@@ -177,3 +177,4 @@ findRequest(msg_t *msg, int optionArea)
     struct in_addr req = *(struct in_addr *)((uint8_t *)occur + 2);
     printf("Request = %s\n", inet_ntoa(req));
 }
+

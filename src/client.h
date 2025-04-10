@@ -3,4 +3,6 @@
 
 int client (int, char **);
 
+static bool get_args(int, char **);
+
 #endif
